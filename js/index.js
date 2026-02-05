@@ -50,10 +50,10 @@ const header = document.getElementById('mainHeader');
 
 window.addEventListener('scroll', () => {
   if (window.scrollY > 20) {
-    header.classList.remove('bg-obsidiancore-950', 'py-4', 'md:py-6', 'lg:py-8');
+    header.classList.remove('bg-obsidiancore-950', 'py-4', 'md:py-5', 'lg:py-6');
     header.classList.add('bg-obsidiancore-950/50', 'backdrop-blur-md', 'shadow-md', 'py-3', 'md:py-4', 'lg:py-6');
   } else {
-    header.classList.add('bg-obsidiancore-950', 'py-4', 'md:py-6', 'lg:py-8');
+    header.classList.add('bg-obsidiancore-950', 'py-4', 'md:py-5', 'lg:py-6');
     header.classList.remove('bg-obsidiancore-950/50', 'backdrop-blur-md', 'shadow-md', 'py-3', 'md:py-4', 'lg:py-6');
   }
 });
