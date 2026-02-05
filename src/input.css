@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-saira: "Saira Extra Condensed", "open-sans";
+  --font-montserrat: "Montserrat", "open-sans";
+  --color-obsidiancore-50: oklch(98.5% 0.000 89.9);
+  --color-obsidiancore-100: oklch(96.7% 0.003 264.5);
+  --color-obsidiancore-200: oklch(92.3% 0.005 286.3);
+  --color-obsidiancore-300: oklch(87.1% 0.005 286.3);
+  --color-obsidiancore-400: oklch(71.2% 0.013 286.1);
+  --color-obsidiancore-500: oklch(55.2% 0.014 285.9);
+  --color-obsidiancore-600: oklch(44.2% 0.015 285.8);
+  --color-obsidiancore-700: oklch(37.0% 0.012 285.8);
+  --color-obsidiancore-800: oklch(26.9% 0.000 89.9);
+  --color-obsidiancore-900: oklch(20.5% 0.000 89.9);
+  --color-obsidiancore-950: oklch(14.5% 0.000 89.9);
+}
